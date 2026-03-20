@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "656666137968",
+    "project_id": "framfresh-ef8b5",
+    "storage_bucket": "framfresh-ef8b5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:656666137968:android:4e05a42dffaec34b5fabb5",
+        "android_client_info": {
+          "package_name": "com.demo.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDsHJiTIZ_sYB-GvZFanuNZC089dI0hQeU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:656666137968:android:4d120411523d57e15fabb5",
+        "android_client_info": {
+          "package_name": "com.demo.notification"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDsHJiTIZ_sYB-GvZFanuNZC089dI0hQeU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
